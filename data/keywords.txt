@@ -1,0 +1,7 @@
+# Служебные слова Python (keywords)
+# Формат: слово код
+def 1
+if 2
+else 3
+while 4
+return 5
